@@ -1,0 +1,8 @@
+# Pasta compilada
+bin/
+
+# Arquivos CSV gerados
+files/*.csv
+
+# VSCode
+.vscode/
